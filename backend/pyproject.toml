@@ -5,6 +5,7 @@ description = "Track my Job Application"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "alembic>=1.20.1",
     "asyncpg>=0.32.0",
     "fastapi[standard]>=0.168.2",
     "sqlalchemy[asyncio]>=2.1.10",
